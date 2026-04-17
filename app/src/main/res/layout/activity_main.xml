@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="#e5ffd4"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=" 🎥 Endworld 🎥 "
+        android:background="@drawable/shape"
+        android:layout_margin="10dp"
+        android:textColor="#03A9F4"
+        android:textSize="40dp"
+        android:textAlignment="center"
+        android:fontFamily="cursive"
+        android:textStyle="bold" />
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sign Up"
+        android:textColor="#00B8D4"
+        android:id="@+id/signup"
+        android:padding="10dp"
+        android:fontFamily="casual"
+        android:textStyle="italic"
+        android:backgroundTint="#FFCDD2"
+        android:layout_margin="20dp"/>
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sign In"
+        android:textColor="#00B8D4"
+        android:id="@+id/signin"
+        android:padding="10dp"
+        android:fontFamily="casual"
+        android:textStyle="italic"
+        android:backgroundTint="#FFCDD2"
+        android:layout_margin="20dp"/>
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="About Us"
+        android:textColor="#00b8d4"
+        android:id="@+id/about"
+        android:padding="10dp"
+        android:fontFamily="casual"
+        android:textStyle="italic"
+        android:layout_margin="20dp"
+        android:backgroundTint="#ffcdd2"/>
+
+<!--    SEARCH GOES HERE -->
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Search Products"
+        android:textColorHint="#F8BBD0"
+        android:background="@drawable/editshape"
+        android:fontFamily="cursive"
+        android:layout_margin="20dp"
+        android:textAlignment="center"/>
+
+<!--    progressbar goes here -->
+
+    <ProgressBar
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/progressbar" />
+
+<!--    recyclerview goes here -->
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/recyclerview"
+        tools:listitem="@layout/single_item"/>
+
+    <include layout="@layout/footer"/>
+
+</LinearLayout>
